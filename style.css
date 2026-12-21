@@ -22,7 +22,7 @@ html{
     padding: 10px;
     color: white;
     margin: 5px;
-    font-size: 40px;  
+    font-size: 10px;  
 }
 
 .li-navbar:hover{
@@ -77,7 +77,7 @@ html{
 }
 
 .h1-footer{
-    font-size: 40px;
+    font-size: 20px;
 }
 
 
